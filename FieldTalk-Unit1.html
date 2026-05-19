@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 — Describing Your Job | TalkItEasy Agro English</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green: #1a5c1a;
+  --green-light: #e8f5e8;
+  --green-mid: #c2e0c2;
+  --green-dark: #0f3a0f;
+  --amber: #b85c00;
+  --amber-light: #fff3e0;
+  --amber-mid: #f59e0b;
+  --navy: #1a2a5c;
+  --navy-light: #eef3fb;
+  --navy-mid: #90b4e0;
+  --teal: #1a4a4a;
+  --teal-light: #e0f2f2;
+  --teal-mid: #80c0c0;
+  --red-light: #fff0f0;
+  --red: #c0392b;
+  --white: #ffffff;
+  --off-white: #fafaf8;
+  --text: #1a1a1a;
+  --muted: #666666;
+  --border: #d4d4d0;
+  --shadow: 0 2px 12px rgba(26,92,26,0.08);
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', sans-serif; background: var(--off-white); color: var(--text); min-height: 100vh; }
+
+/* HEADER */
+.site-header { background: var(--green); padding: 0 24px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 16px rgba(0,0,0,0.15); }
+.header-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.brand { font-family: 'DM Serif Display', serif; color: var(--white); font-size: 18px; }
+.brand span { font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: 13px; opacity: 0.75; margin-left: 8px; }
+.unit-badge { background: rgba(255,255,255,0.15); color: var(--white); font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 20px; letter-spacing: 0.5px; text-transform: uppercase; }
+
+/* TABS */
+.tabs-wrapper { background: var(--white); border-bottom: 1px solid var(--border); padding: 0 24px; position: sticky; top: 56px; z-index: 90; box-shadow: var(--shadow); }
+.tabs-inner { max-width: 900px; margin: 0 auto; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 10px 0; }
+.tabs-inner::-webkit-scrollbar { display: none; }
+.tab-btn { background: none; border: 1.5px solid var(--border); border-radius: 20px; padding: 7px 18px; font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap; transition: all 0.2s; }
+.tab-btn:hover { border-color: var(--green); color: var(--green); }
+.tab-btn.active { background: var(--green); border-color: var(--green); color: var(--white); }
+
+/* CONTENT */
+.content { max-width: 900px; margin: 0 auto; padding: 32px 24px 100px; }
+.day-panel { display: none; }
+.day-panel.active { display: block; }
+
+/* DAY HEADER */
+.day-header { border-radius: var(--radius); padding: 28px 32px; margin-bottom: 28px; position: relative; overflow: hidden; background: var(--green); }
+.day-header::after { content: ''; position: absolute; right: -20px; top: -20px; width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,0.05); }
+.day-header::before { content: ''; position: absolute; right: 40px; bottom: -30px; width: 80px; height: 80px; border-radius: 50%; background: rgba(255,255,255,0.04); }
+.day-number { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.55); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; }
+.day-title { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--white); margin-bottom: 8px; line-height: 1.2; }
+.day-subtitle { font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.5; }
+.day-time { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.15); color: var(--white); font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 20px; margin-top: 12px; }
+
+/* VIDEO BUTTON */
+.video-btn-wrap { margin: 18px 0; }
+.video-btn { display: inline-flex; align-items: center; gap: 10px; background: var(--navy); color: var(--white); border: none; border-radius: 8px; padding: 12px 20px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; text-decoration: none; }
+.video-btn:hover { background: #0f1e40; transform: translateY(-1px); box-shadow: 0 4px 14px rgba(26,42,92,0.25); }
+.video-btn svg { flex-shrink: 0; }
+
+
+
+/* PROGRESS */
+.progress-bar { background: var(--green-light); border-radius: 4px; height: 5px; margin-bottom: 28px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, var(--green), #4caf50); border-radius: 4px; transition: width 0.6s ease; }
+
+/* SECTION */
+.section { margin-bottom: 36px; }
+.section-title { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--green); margin-bottom: 4px; }
+.section-time { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: 0.5px; margin-bottom: 12px; text-transform: uppercase; }
+.section-intro { font-size: 14px; color: var(--muted); margin-bottom: 16px; line-height: 1.65; }
+hr.rule { border: none; border-top: 1.5px solid var(--green-mid); margin: 28px 0; }
+
+/* QUESTION BLOCK */
+.qblock { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; margin-bottom: 14px; box-shadow: var(--shadow); }
+.qlabel { font-size: 12px; font-weight: 700; color: var(--green); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.4px; }
+.qlabel.navy { color: var(--navy); }
+.qlabel.amber { color: var(--amber); }
+.qtext { font-size: 14px; color: var(--text); line-height: 1.65; margin-bottom: 10px; }
+.qhint { font-size: 12px; color: var(--muted); font-style: italic; margin-bottom: 10px; line-height: 1.5; }
+
+/* INPUTS */
+textarea { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; font-family: 'DM Sans', sans-serif; font-size: 14px; color: var(--text); background: var(--off-white); resize: vertical; min-height: 72px; transition: border-color 0.2s, box-shadow 0.2s; line-height: 1.6; }
+textarea:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(26,92,26,0.1); background: var(--white); }
+input[type="text"] { width: 100%; border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 10px 14px; font-family: 'DM Sans', sans-serif; font-size: 14px; color: var(--text); background: var(--off-white); transition: border-color 0.2s; }
+input[type="text"]:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(26,92,26,0.1); background: var(--white); }
+
+/* BOXES */
+.tip-box { background: var(--green-light); border-left: 3px solid var(--green); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 12px 16px; font-size: 13px; color: var(--muted); font-style: italic; line-height: 1.6; margin: 12px 0; }
+.tip-box.amber { background: var(--amber-light); border-left-color: var(--amber); }
+.tip-box.navy { background: var(--navy-light); border-left-color: var(--navy); }
+.tip-box.red { background: var(--red-light); border-left-color: var(--red); color: var(--red); font-style: normal; font-weight: 500; font-size: 12px; }
+.tip-box.teal { background: var(--teal-light); border-left-color: var(--teal); }
+
+/* GRAMMAR BOX */
+.grammar-box { background: var(--navy); border-radius: var(--radius); padding: 20px 24px; margin: 16px 0; }
+.grammar-formula { font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 500; color: var(--white); text-align: center; letter-spacing: 0.3px; margin-bottom: 14px; }
+.grammar-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.grammar-card { background: rgba(255,255,255,0.08); border-radius: var(--radius-sm); padding: 12px 14px; }
+.grammar-card-title { font-size: 11px; font-weight: 700; color: var(--navy-mid); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.grammar-card-example { font-size: 13px; color: rgba(255,255,255,0.85); font-style: italic; line-height: 1.6; }
+.grammar-card-meaning { font-size: 11px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+
+/* SPEAK BUTTON — inline next to text */
+
+/* VOCABULARY CARDS */
+.vocab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+.vocab-card { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--green); border-radius: var(--radius); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; box-shadow: var(--shadow); transition: border-left-color 0.2s, box-shadow 0.2s; }
+.vocab-card:hover { border-left-color: var(--amber); box-shadow: 0 4px 16px rgba(26,92,26,0.12); }
+.vocab-word { font-family: 'DM Sans', sans-serif; font-size: 15px; font-weight: 700; color: var(--text); }
+.vocab-translation { font-size: 12.5px; color: var(--muted); }
+.vocab-example { font-size: 12.5px; color: var(--green); font-style: italic; font-family: 'JetBrains Mono', monospace; margin-top: 2px; line-height: 1.5; }
+
+/* PROFILE CARDS */
+.profiles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+.profile-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.profile-header { background: var(--green); padding: 12px 16px; }
+.profile-name { font-size: 13px; font-weight: 700; color: var(--white); }
+.profile-role { font-size: 11px; color: rgba(255,255,255,0.7); margin-top: 2px; }
+.profile-body { padding: 14px 16px; font-size: 13px; color: var(--text); line-height: 1.65; }
+.profile-body strong { color: var(--green); }
+
+/* CHUNK GRID */
+.chunk-bank { background: var(--green-light); border-radius: var(--radius); padding: 18px 20px; margin: 14px 0; }
+.chunk-bank-title { font-size: 12px; font-weight: 700; color: var(--green); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px; }
+.chunk-list { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.chunk-item { font-size: 13px; font-weight: 600; color: var(--green); display: flex; align-items: center; gap: 6px; line-height: 1.4; padding: 6px 8px; background: rgba(255,255,255,0.6); border-radius: 6px; }
+
+.chunk-item::before { content: none; }
+.chunk-check { font-size: 11px; flex-shrink: 0; }
+
+/* CONTRAST TABLE */
+.contrast-table { width: 100%; border-collapse: collapse; margin: 14px 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.contrast-table th { background: var(--navy); color: var(--white); padding: 10px 14px; font-size: 12px; font-weight: 700; text-align: left; letter-spacing: 0.3px; }
+.contrast-table td { padding: 10px 14px; font-size: 13px; border-bottom: 1px solid var(--border); background: var(--white); vertical-align: top; line-height: 1.5; }
+.contrast-table tr:last-child td { border-bottom: none; }
+.contrast-table td:first-child { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: var(--green); background: var(--green-light); width: 80px; }
+.contrast-table td em { color: var(--navy); font-style: italic; }
+.contrast-table td small { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+
+/* WORD BANK */
+.word-bank { background: var(--amber-light); border: 1px dashed var(--amber-mid); border-radius: var(--radius); padding: 14px 18px; margin: 12px 0; }
+.word-bank-title { font-size: 12px; font-weight: 700; color: var(--amber); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.word-bank-words { font-size: 13px; color: var(--text); line-height: 1.8; }
+.word-bank-words span { background: white; border: 1px solid var(--amber-mid); border-radius: 4px; padding: 1px 7px; margin: 2px; display: inline-block; font-weight: 500; }
+
+/* AUDIO BOX */
+.audio-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 20px; box-shadow: var(--shadow); }
+.audio-header { background: var(--teal); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; }
+.audio-speaker { font-size: 14px; font-weight: 700; color: var(--white); display: flex; align-items: center; gap: 8px; }
+.audio-role { font-size: 11px; color: rgba(255,255,255,0.65); margin-top: 2px; }
+.audio-play-btn { background: rgba(255,255,255,0.2); border: none; color: var(--white); font-size: 12px; font-weight: 600; padding: 5px 14px; border-radius: 14px; cursor: pointer; font-family: 'DM Sans', sans-serif; transition: background 0.2s; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.audio-play-btn:hover { background: rgba(255,255,255,0.35); }
+.script-toggle { background: rgba(255,255,255,0.12); border: 1.5px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.85); font-size: 11px; font-weight: 600; padding: 5px 12px; border-radius: 14px; cursor: pointer; font-family: 'DM Sans', sans-serif; transition: background 0.2s; }
+.script-toggle:hover { background: rgba(255,255,255,0.22); }
+.audio-script { background: var(--teal-light); padding: 14px 18px; font-size: 13px; color: var(--teal); line-height: 1.8; border-left: 3px solid var(--teal); display: none; }
+.audio-script.visible { display: block; }
+.audio-script .script-sentence { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.audio-script .script-sentence span { flex: 1; font-style: italic; }
+.audio-body { padding: 18px; }
+.audio-btn-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+/* CORRECTOR */
+.corrector-wrap { display: grid; grid-template-columns: 1fr 1fr 120px; gap: 10px; align-items: start; margin-top: 6px; }
+.check-btn { background: var(--navy); color: var(--white); border: none; border-radius: var(--radius-sm); padding: 10px 14px; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; height: 42px; }
+.check-btn:hover { background: var(--green); }
+.check-btn.check-all { background: var(--teal); display: block; width: 100%; height: auto; padding: 12px; border-radius: var(--radius); font-size: 14px; margin-top: 8px; }
+.check-btn.check-all:hover { background: var(--green); }
+.feedback-correct { display: flex; align-items: center; gap: 6px; background: var(--green-light); border: 1.5px solid var(--green-mid); border-radius: var(--radius-sm); padding: 8px 12px; font-size: 13px; font-weight: 600; color: var(--green); margin-top: 8px; }
+.feedback-wrong { display: flex; align-items: center; gap: 6px; background: var(--red-light); border: 1.5px solid #f5c6c6; border-radius: var(--radius-sm); padding: 8px 12px; font-size: 13px; font-weight: 600; color: var(--red); margin-top: 8px; }
+.feedback-open { display: flex; align-items: flex-start; gap: 6px; background: var(--teal-light); border: 1.5px solid var(--teal-mid); border-radius: var(--radius-sm); padding: 8px 12px; font-size: 13px; font-weight: 600; color: var(--teal); margin-top: 8px; }
+.feedback-hint { font-size: 12px; font-weight: 400; color: var(--muted); margin-left: 4px; }
+.score-bar { background: var(--green-light); border-radius: var(--radius); padding: 14px 18px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--green-mid); }
+.score-label { font-size: 13px; font-weight: 600; color: var(--green); }
+.score-num { font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 700; color: var(--green); }
+
+/* SEE EXAMPLE */
+.see-example-wrap { margin-top: 10px; }
+.see-example-btn { background: none; border: 1.5px solid var(--amber-mid); border-radius: 20px; padding: 6px 14px; font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 600; color: var(--amber); cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 6px; }
+.see-example-btn:hover { background: var(--amber); color: var(--white); border-color: var(--amber); }
+.example-panel { background: var(--amber-light); border-left: 3px solid var(--amber); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 12px 16px; margin-top: 8px; display: none; }
+.example-panel.visible { display: block; }
+.example-label { font-size: 11px; font-weight: 700; color: var(--amber); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.example-text { font-size: 13px; color: var(--text); line-height: 1.7; font-style: italic; }
+
+/* PITCH BUILDER */
+.pitch-section { background: var(--white); border: 1.5px solid var(--green-mid); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 14px; }
+.pitch-section-label { font-size: 11px; font-weight: 700; color: var(--green); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; font-family: 'JetBrains Mono', monospace; }
+.pitch-section-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+.pitch-section-hint { font-size: 12px; color: var(--muted); font-style: italic; margin-bottom: 10px; line-height: 1.5; }
+
+/* READY BOX */
+.ready-box { background: var(--green); border-radius: var(--radius); padding: 24px 28px; margin-top: 28px; }
+.ready-box p { color: rgba(255,255,255,0.85); font-size: 14px; line-height: 1.7; margin-bottom: 8px; }
+.ready-box p:last-child { margin-bottom: 0; }
+.ready-box strong { color: var(--white); }
+
+/* COMPARISON BOX */
+.comparison-box { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+.comparison-side { border-radius: var(--radius); padding: 16px 18px; }
+.comparison-side.left { background: var(--navy-light); border: 1px solid var(--navy-mid); }
+.comparison-side.right { background: var(--green-light); border: 1px solid var(--green-mid); }
+.comparison-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.comparison-side.left .comparison-label { color: var(--navy); }
+.comparison-side.right .comparison-label { color: var(--green); }
+
+/* TOOLBAR */
+.toolbar { position: fixed; bottom: 24px; right: 24px; display: flex; flex-direction: column; gap: 8px; z-index: 200; }
+.toolbar-btn { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 24px; border: none; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 16px rgba(0,0,0,0.15); transition: all 0.2s; white-space: nowrap; }
+.toolbar-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+.toolbar-btn.save { background: var(--green); color: var(--white); }
+.toolbar-btn.download { background: var(--navy); color: var(--white); }
+.toolbar-btn.clear { background: var(--white); color: var(--amber); border: 1.5px solid var(--amber); }
+
+/* SAVE INDICATOR */
+.save-indicator { position: fixed; bottom: 24px; left: 24px; font-size: 12px; color: var(--muted); background: var(--white); padding: 6px 12px; border-radius: 20px; border: 1px solid var(--border); opacity: 0; transition: opacity 0.3s; }
+.save-indicator.show { opacity: 1; }
+
+/* ERROR/CORRECT sentences */
+.error-sentence { font-size: 14px; font-style: italic; color: var(--red); background: var(--red-light); padding: 10px 14px; border-radius: var(--radius-sm); margin-bottom: 8px; border-left: 3px solid var(--red); }
+.correct-sentence { font-size: 14px; font-style: italic; color: var(--green); background: var(--green-light); padding: 10px 14px; border-radius: var(--radius-sm); margin-bottom: 8px; border-left: 3px solid var(--green); }
+
+@media (max-width: 600px) {
+  /* HEADER */
+  .site-header { padding: 0 14px; }
+  .brand { font-size: 15px; }
+  .brand span { display: none; }
+  .unit-badge { font-size: 10px; padding: 3px 8px; }
+
+  /* TABS — scrollable horizontal strip, tighter */
+  .tabs-wrapper { padding: 0 14px; }
+  .tabs-inner { gap: 5px; padding: 8px 0; }
+  .tab-btn { font-size: 11px; padding: 5px 11px; }
+
+  /* CONTENT */
+  .content { padding: 16px 14px 140px; }
+
+  /* DAY HEADER */
+  .day-header { padding: 18px 16px; margin-bottom: 20px; }
+  .day-title { font-size: 20px; }
+  .day-subtitle { font-size: 12px; }
+  .day-time { font-size: 11px; }
+
+  /* VIDEO BUTTON */
+  .video-btn { width: 100%; justify-content: center; font-size: 13px; }
+
+  /* GRIDS → single column */
+  .profiles-grid { grid-template-columns: 1fr; }
+  .grammar-row { grid-template-columns: 1fr; }
+  .chunk-list { grid-template-columns: 1fr; }
+  .comparison-box { grid-template-columns: 1fr; }
+  .vocab-grid { grid-template-columns: 1fr; }
+  .vocab-card { border-left-width: 4px; }
+
+  /* GRAMMAR BOX */
+  .grammar-formula { font-size: 12px; }
+  .grammar-card-example { font-size: 12px; }
+
+  /* CORRECTOR — stack vertically */
+  .corrector-wrap { grid-template-columns: 1fr !important; gap: 8px; }
+  .corrector-wrap .check-btn { grid-column: 1; width: 100%; height: 42px; }
+
+  /* AUDIO HEADER — stack speaker info and buttons */
+  .audio-header { flex-direction: column; align-items: flex-start; gap: 10px; padding: 12px 14px; }
+  .audio-btn-row { width: 100%; }
+  .audio-play-btn { flex: 1; justify-content: center; }
+  .script-toggle { flex: 1; text-align: center; }
+
+  /* AUDIO BODY */
+  .audio-body { padding: 14px; }
+
+  /* WORD BANK */
+  .word-bank { padding: 12px 14px; }
+  .word-bank-words span { font-size: 12px; }
+
+  /* PITCH SECTION */
+  .pitch-section { padding: 14px; }
+  .pitch-section-hint { font-size: 11px; }
+
+  /* QBLOCK */
+  .qblock { padding: 14px; }
+
+  /* SCORE BAR */
+  .score-bar { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .score-num { font-size: 18px; }
+
+  /* SECTION TITLE */
+  .section-title { font-size: 17px; }
+
+  /* TOOLBAR — horizontal row at bottom, full width */
+  .toolbar {
+    bottom: 0;
+    right: 0;
+    left: 0;
+    flex-direction: row;
+    justify-content: stretch;
+    gap: 0;
+    padding: 10px 14px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+    border-radius: 0;
+  }
+  .toolbar-btn {
+    flex: 1;
+    justify-content: center;
+    font-size: 12px;
+    padding: 9px 6px;
+    border-radius: 8px;
+    box-shadow: none;
+    margin: 0 3px;
+  }
+  .toolbar-btn:hover { transform: none; }
+
+  /* SAVE INDICATOR — above toolbar */
+  .save-indicator { bottom: calc(68px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); }
+
+
+
+  /* READY BOX */
+  .ready-box { padding: 18px; }
+  .ready-box p { font-size: 13px; }
+
+  /* TIP BOX */
+  .tip-box { font-size: 12px; }
+
+  /* CHUNK BANK */
+  .chunk-bank { padding: 14px; }
+}
+</style>
+</head>
+<body>
+
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">TalkItEasy <span>Agro English Program</span></div>
+    <div class="unit-badge">Unit 1 — Book 2</div>
+  </div>
+</header>
+
+<div class="tabs-wrapper">
+  <div class="tabs-inner">
+    <button class="tab-btn active" onclick="switchDay(1)">Day 1 — Activate</button>
+    <button class="tab-btn" onclick="switchDay(2)">Day 2 — Prepositions</button>
+    <button class="tab-btn" onclick="switchDay(3)">Day 3 — Chunks</button>
+    <button class="tab-btn" onclick="switchDay(4)">Day 4 — Listening</button>
+    <button class="tab-btn" onclick="switchDay(5)">Day 5 — Your Pitch</button>
+  </div>
+</div>
+
+<div class="content">
+
+<!-- ══════════════════════════════════════════════════════ DAY 1 ══ -->
+<div class="day-panel active" id="day-1">
+  <div class="day-header">
+    <div class="day-number">Unit 1 · Book 2 · Describing Your Job</div>
+    <div class="day-title">Activate + Diagnostic</div>
+    <div class="day-subtitle">No preparation needed — just write what you have right now</div>
+    <div class="day-time">⏱ 20–25 minutes</div>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" style="width:20%"></div></div>
+
+  <!-- VIDEO -->
+  <div class="video-btn-wrap">
+    <button class="video-btn" onclick="openYtModal('https://youtu.be/f3RJvO_NLeQ')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Assistir Vídeo — Dia 1
+    </button>
+  </div>
+
+  <div class="tip-box">Today's goal is simple: describe your job in English the way you can right now. Don't worry about being perfect — this is YOUR starting point. You will come back to this on Day 5 and see exactly how much you've grown.</div>
+
+  <!-- VOCABULARY DAY 1 -->
+  <div class="section">
+    <div class="section-title">Key Vocabulary — Day 1</div>
+    <div class="section-intro">Review the vocabulary below before starting the exercises.</div>
+    <div class="vocab-grid" id="vocab-d1"></div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 1 -->
+  <div class="section">
+    <div class="section-title">Part 1: The 30-Second Problem</div>
+    <div class="section-time">⏱ 8–10 minutes</div>
+    <div class="section-intro">Imagine you are at an international trade fair in São Paulo. A potential buyer from Australia walks up to you, extends their hand, and says: <strong>"Nice to meet you. What do you do?"</strong> You have 30 seconds.</div>
+
+    <div class="qblock">
+      <div class="qlabel">Your 30-second attempt — right now, no dictionary</div>
+      <div class="qhint">Write in English exactly as it comes. Even if it feels incomplete. Even if you mix Portuguese and English. Just write.</div>
+      <textarea id="d1_pitch_attempt" placeholder="Write what you would say right now..." rows="5"></textarea>
+    </div>
+
+    <div class="qblock">
+      <div class="qlabel">What felt most difficult?</div>
+      <div class="qhint">Was it the vocabulary? The structure? Not knowing how to describe your responsibilities?</div>
+      <textarea id="d1_difficulty" placeholder="Write what felt most challenging..." rows="3"></textarea>
+    </div>
+
+    <div class="tip-box amber">Keep this page. On Day 5, you will do this exact exercise again — and the difference will surprise you.</div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 2 -->
+  <div class="section">
+    <div class="section-title">Part 2: Your Professional Reality</div>
+    <div class="section-time">⏱ 12–14 minutes</div>
+    <div class="section-intro">Now take more time. Answer each question in complete sentences in English. Write about YOUR real job — not a fictional one.</div>
+
+    <div class="qblock">
+      <div class="qlabel">Question 1</div>
+      <div class="qtext">What is your job title, and where do you work?</div>
+      <textarea id="d1_q1" placeholder="Write your answer here..." rows="3"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Question 2</div>
+      <div class="qtext">What are your 3 main responsibilities?</div>
+      <textarea id="d1_q2" placeholder="Write your answer here..." rows="3"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Question 3</div>
+      <div class="qtext">Who do you work with on a daily basis?</div>
+      <textarea id="d1_q3" placeholder="Write your answer here..." rows="3"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Question 4</div>
+      <div class="qtext">What products or services do you deal with?</div>
+      <textarea id="d1_q4" placeholder="Write your answer here..." rows="3"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Question 5</div>
+      <div class="qtext">What is one thing that makes your job unique or challenging?</div>
+      <textarea id="d1_q5" placeholder="Write your answer here..." rows="3"></textarea>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 3 -->
+  <div class="section">
+    <div class="section-title">Part 3: Describing Someone Else</div>
+    <div class="section-time">⏱ 3–4 minutes</div>
+    <div class="section-intro">Read these two professional profiles. Then describe each one in one sentence — in the third person (he/she). Don't worry about grammar yet — just try.</div>
+
+    <div class="profiles-grid">
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="profile-name">Jake Collins</div>
+          <div class="profile-role">Farm Manager · Greenfields Farm</div>
+        </div>
+        <div class="profile-body">
+          <strong>I'm a farm manager</strong> at Greenfields Farm. I've worked here for fifteen years. I mainly focus on crop production, and <strong>I'm in charge of</strong> planting and harvesting.
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="profile-name">Carla Munhoz</div>
+          <div class="profile-role">Agricultural Consultant · Agro Advisors</div>
+        </div>
+        <div class="profile-body">
+          <strong>I work as an</strong> agricultural consultant for Agro Advisors. I <strong>offer advice</strong> to farmers throughout the region. I <strong>specialize in</strong> soil health and sustainable farming practices.
+        </div>
+      </div>
+    </div>
+
+    <div class="qblock">
+      <div class="qlabel">Describe Jake — use HE</div>
+      <div class="qhint">Try to write one or two sentences. Start with: He works...</div>
+      <textarea id="d1_jake" placeholder="He works..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" data-example="ex_d1_jake" onclick="toggleExample('ex_d1_jake')">💡 See Example</button>
+        <div class="example-panel" id="ex_d1_jake">
+          <div class="example-label">Example answer</div>
+          <div class="example-text">He works at Greenfields Farm as a farm manager. He mainly focuses on crop production and is in charge of planting and harvesting. He has worked at the same farm for fifteen years.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qblock">
+      <div class="qlabel">Describe Carla — use SHE</div>
+      <div class="qhint">Try to write one or two sentences. Start with: She works...</div>
+      <textarea id="d1_carla" placeholder="She works..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" data-example="ex_d1_carla" onclick="toggleExample('ex_d1_carla')">💡 See Example</button>
+        <div class="example-panel" id="ex_d1_carla">
+          <div class="example-label">Example answer</div>
+          <div class="example-text">She works as an agricultural consultant for Agro Advisors. She offers advice to farmers throughout the region and specializes in soil health and sustainable farming practices.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip-box">Notice anything? When you describe yourself, you say <em>"I work"</em>. When you describe Jake, you say <em>"He works"</em>. That small change — adding an S — is one of the most important patterns in English. You'll understand it completely by Day 4.</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ DAY 2 ══ -->
+<div class="day-panel" id="day-2">
+  <div class="day-header">
+    <div class="day-number">Unit 1 · Book 2 · Describing Your Job</div>
+    <div class="day-title">Work IN / AT / WITH / AS</div>
+    <div class="day-subtitle">One word changes everything — discover why</div>
+    <div class="day-time">⏱ 20–25 minutes</div>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div>
+
+  <!-- VIDEO -->
+  <div class="video-btn-wrap">
+    <button class="video-btn" onclick="openYtModal('https://youtu.be/OHvoJ4Rlsng')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Assistir Vídeo — Dia 2
+    </button>
+  </div>
+
+  <div class="tip-box">One of the most common mistakes in professional English is using the wrong preposition with WORK. Today you discover why each one carries a different meaning — and start using them about your own job.</div>
+
+  <!-- VOCABULARY DAY 2 -->
+  <div class="section">
+    <div class="section-title">Key Vocabulary — Day 2</div>
+    <div class="section-intro">Review the vocabulary below before doing the exercises.</div>
+    <div class="vocab-grid" id="vocab-d2"></div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 1 -->
+  <div class="section">
+    <div class="section-title">Part 1: Discover the Difference</div>
+    <div class="section-time">⏱ 8–10 minutes</div>
+    <div class="section-intro">Read each pattern carefully. Pay attention to what changes in meaning — not just in form.</div>
+
+    <div class="grammar-box">
+      <div class="grammar-formula">WORK + preposition = different meaning</div>
+      <div class="grammar-row">
+        <div class="grammar-card">
+          <div class="grammar-card-title">WORK IN</div>
+          <div class="grammar-card-example">
+            "I work in grain marketing."<br>
+            "I work in animal health."
+          </div>
+          <div class="grammar-card-meaning">→ an area, sector or field</div>
+        </div>
+        <div class="grammar-card">
+          <div class="grammar-card-title">WORK AT</div>
+          <div class="grammar-card-example">
+            "I work at OvoPrime."<br>
+            "I work at Greenfields Farm."
+          </div>
+          <div class="grammar-card-meaning">→ a specific company or place</div>
+        </div>
+        <div class="grammar-card">
+          <div class="grammar-card-title">WORK WITH</div>
+          <div class="grammar-card-example">
+            "I work with cattle ranchers."<br>
+            "I work with export documentation."
+          </div>
+          <div class="grammar-card-meaning">→ people, tools or processes</div>
+        </div>
+        <div class="grammar-card">
+          <div class="grammar-card-title">WORK AS</div>
+          <div class="grammar-card-example">
+            "I work as a grain merchandiser."<br>
+            "She works as a livestock specialist."
+          </div>
+          <div class="grammar-card-meaning">→ your job title or role</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip-box navy">Notice the third example: <strong>She works as a livestock specialist.</strong> When we describe someone else, WORK becomes WORKS. You'll see this pattern a lot today — pay attention to it.</div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 2 -->
+  <div class="section">
+    <div class="section-title">Part 2: Spot the Pattern</div>
+    <div class="section-time">⏱ 6–8 minutes</div>
+    <div class="section-intro">Choose the correct preposition AND write in one word why you chose it. Click <strong>✓ Check</strong> to see if you're right.</div>
+
+    <div id="preposition-exercises"></div>
+    <button class="check-btn check-all" onclick="checkAllPreps()">✓ Check All Prepositions</button>
+    <div class="score-bar" id="score-bar" style="display:none;">
+      <div class="score-label">Your score</div>
+      <div class="score-num" id="score-display">0 / 6</div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 3 -->
+  <div class="section">
+    <div class="section-title">Part 3: About YOU — First Person</div>
+    <div class="section-time">⏱ 5–6 minutes</div>
+    <div class="section-intro">Use all 4 patterns to describe your own professional reality.</div>
+
+    <div class="qblock">
+      <div class="qlabel">I work IN...</div>
+      <textarea id="d2_in" placeholder="I work in..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_in')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_in"><div class="example-label">Example</div><div class="example-text">I work in animal health and sustainable agriculture.</div></div>
+      </div>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">I work AT...</div>
+      <textarea id="d2_at" placeholder="I work at..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_at')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_at"><div class="example-label">Example</div><div class="example-text">I work at AgroBrasil, a grain cooperative in Goiás.</div></div>
+      </div>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">I work WITH...</div>
+      <textarea id="d2_with" placeholder="I work with..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_with')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_with"><div class="example-label">Example</div><div class="example-text">I work with cattle ranchers, field technicians, and export agents.</div></div>
+      </div>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">I work AS...</div>
+      <textarea id="d2_as" placeholder="I work as..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_as')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_as"><div class="example-label">Example</div><div class="example-text">I work as a grain logistics coordinator.</div></div>
+      </div>
+    </div>
+
+    <div class="tip-box">Now challenge yourself: combine two or three patterns into ONE sentence. Example: <em>"I work as a logistics coordinator at NutriRações, and I work with truck drivers and warehouse teams every day."</em></div>
+
+    <div class="qblock">
+      <div class="qlabel">My combined sentence:</div>
+      <textarea id="d2_combined" placeholder="Write a sentence that combines 2 or 3 patterns..." rows="3"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_combined')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_combined"><div class="example-label">Example — combined sentence</div><div class="example-text">I work as a livestock specialist at SuinTech, and I work with farmers and nutrition consultants across three states.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 4 -->
+  <div class="section">
+    <div class="section-title">Part 4: About Someone Else — Third Person</div>
+    <div class="section-time">⏱ 4–5 minutes</div>
+    <div class="section-intro">Read these two profiles. Then describe each one using the 4 patterns — in the third person. Pay attention: when you say HE or SHE, the verb changes.</div>
+
+    <div class="profiles-grid">
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="profile-name">Tom Novak</div>
+          <div class="profile-role">Livestock Specialist</div>
+        </div>
+        <div class="profile-body">Works full-time as a livestock specialist. Responsible for managing animal nutrition and welfare. Clients are cattle ranchers and dairy farmers.</div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="profile-name">Nina Ford</div>
+          <div class="profile-role">Grain Merchandiser · Harvester Co-op</div>
+        </div>
+        <div class="profile-body">Works in grain marketing at Harvester Co-op. As a grain merchandiser, mainly negotiates sales contracts with farmers and buyers.</div>
+      </div>
+    </div>
+
+    <div class="tip-box red">⚠ Watch out: I work → He works / She works. Don't forget the S!</div>
+
+    <div class="qblock">
+      <div class="qlabel">Describe Tom — use HE WORKS</div>
+      <textarea id="d2_tom" placeholder="He works as... He works with... He works at..." rows="3"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_tom')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_tom"><div class="example-label">Example answer</div><div class="example-text">He works full-time as a livestock specialist. He's responsible for managing animal nutrition and welfare. He works with cattle ranchers and dairy farmers.</div></div>
+      </div>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Describe Nina — use SHE WORKS</div>
+      <textarea id="d2_nina" placeholder="She works in... She works at... She works with..." rows="3"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d2_nina')">💡 See Example</button>
+        <div class="example-panel" id="ex_d2_nina"><div class="example-label">Example answer</div><div class="example-text">She works in grain marketing at Harvester Co-op. She works as a grain merchandiser and mainly negotiates sales contracts with farmers and buyers.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ DAY 3 ══ -->
+<div class="day-panel" id="day-3">
+  <div class="day-header">
+    <div class="day-number">Unit 1 · Book 2 · Describing Your Job</div>
+    <div class="day-title">Responsibility Chunks</div>
+    <div class="day-subtitle">Sound professional in English — it's about the right tools, not just the right words</div>
+    <div class="day-time">⏱ 20–25 minutes</div>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" style="width:60%"></div></div>
+
+  <!-- VIDEO -->
+  <div class="video-btn-wrap">
+    <button class="video-btn" onclick="openYtModal('https://youtu.be/1RK5tkzy-_Y')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Assistir Vídeo — Dia 3
+    </button>
+  </div>
+
+  <div class="tip-box">The way you describe your responsibilities can make you sound junior or senior — even if the content is exactly the same. These 8 chunks are what professionals use. Today you make them yours.</div>
+
+  <!-- VOCABULARY DAY 3 -->
+  <div class="section">
+    <div class="section-title">Key Vocabulary — Day 3</div>
+    <div class="section-intro">Review the vocabulary below before starting.</div>
+    <div class="vocab-grid" id="vocab-d3"></div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 1 -->
+  <div class="section">
+    <div class="section-title">Part 1: Your Chunk Bank</div>
+    <div class="section-time">⏱ 3 minutes</div>
+    <div class="section-intro">Read all 8 expressions carefully. Listen to each one, repeat it out loud, and notice the difference between them.</div>
+
+    <div class="chunk-bank">
+      <div class="chunk-bank-title">8 Professional Responsibility Chunks</div>
+      <div class="chunk-list" id="chunk-bank-list"></div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 2 -->
+  <div class="section">
+    <div class="section-title">Part 2: Feel the Difference</div>
+    <div class="section-time">⏱ 6–7 minutes</div>
+    <div class="section-intro">These chunks are NOT interchangeable. Read the pairs and write what you think the difference is.</div>
+
+    <div class="qblock">
+      <div class="qlabel">I'm responsible for... vs. I'm in charge of...</div>
+      <div class="qtext">Both show responsibility — but which one sounds more senior? Which implies you manage a team?</div>
+      <textarea id="d3_diff1" placeholder="Write what you think the difference is..." rows="2"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">I deal with... vs. I focus on...</div>
+      <div class="qtext">Both describe what you work on — but which suggests daily routine? Which suggests priority or expertise?</div>
+      <textarea id="d3_diff2" placeholder="Write what you think the difference is..." rows="2"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">I specialize in... vs. I offer advice on...</div>
+      <div class="qtext">Both suggest expertise — but which implies you are a consultant? Which implies deep technical knowledge?</div>
+      <textarea id="d3_diff3" placeholder="Write what you think the difference is..." rows="2"></textarea>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 3 -->
+  <div class="section">
+    <div class="section-title">Part 3: Word Bank Practice</div>
+    <div class="section-time">⏱ 7–8 minutes</div>
+    <div class="section-intro">Combine each chunk with a word or phrase from the Word Bank below. Write complete sentences about real agribusiness contexts.</div>
+
+    <div class="word-bank">
+      <div class="word-bank-title">🧾 Word Bank</div>
+      <div class="word-bank-words">
+        <span>nutrition</span><span>field support</span><span>vaccination programs</span><span>grain sales</span><span>biosecurity</span><span>farm visits</span><span>technical meetings</span><span>client communication</span><span>logistics</span><span>poultry performance</span><span>animal health</span><span>cattle reproduction</span><span>contracts and pricing</span><span>export documentation</span><span>quality control</span>
+      </div>
+    </div>
+
+    <div id="chunk-practice-d3"></div>
+
+    <button class="check-btn check-all" onclick="checkAllChunks()">✓ Check All Chunks</button>
+    <div id="chunk-score-display" style="display:none;" class="score-bar">
+      <div class="score-label">Chunk practice score</div>
+      <div class="score-num" id="chunk-score-num">-</div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 4 -->
+  <div class="section">
+    <div class="section-title">Part 4: About YOU + About Someone Else</div>
+    <div class="section-time">⏱ 6–7 minutes</div>
+    <div class="section-intro">Choose the 4 chunks that best describe YOUR job. Write your real sentences — these are the ones you will use in class.</div>
+
+    <div class="qblock">
+      <div class="qlabel navy">My 4 chunks — first person (I)</div>
+      <div class="qhint">Write 4 complete sentences about your real professional responsibilities.</div>
+      <textarea id="d3_my_chunks" placeholder="1. I'm responsible for...&#10;2. I deal with...&#10;3. I specialize in...&#10;4. I focus on..." rows="6"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d3_my_chunks')">💡 See Example</button>
+        <div class="example-panel" id="ex_d3_my_chunks"><div class="example-label">Example — 4 chunks (first person)</div><div class="example-text">1. I'm responsible for managing export documentation and client relationships.<br>2. I deal with international buyers and freight agents every day.<br>3. I specialize in grain logistics for soybean and corn exports.<br>4. I focus on delivery timelines and quality control.</div></div>
+      </div>
+    </div>
+
+    <div class="tip-box">Now think of a colleague, a client, or someone you work with. Describe their job using the same chunks — but in the third person. Remember: I deal with → He/She deals with.</div>
+
+    <div class="qblock">
+      <div class="qlabel navy">A colleague or professional I know — third person (he/she)</div>
+      <div class="qhint">Write 2–3 sentences. Don't forget the S on the verb!</div>
+      <textarea id="d3_colleague" placeholder="He/She works as... He/She is responsible for... He/She deals with..." rows="4"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d3_colleague')">💡 See Example</button>
+        <div class="example-panel" id="ex_d3_colleague"><div class="example-label">Example — third person</div><div class="example-text">She works as an agronomist at a large cooperative in Mato Grosso. She's responsible for monitoring crop health across multiple farms. She deals with farmers, technicians, and suppliers on a daily basis.</div></div>
+      </div>
+    </div>
+
+    <div class="tip-box red">⚠ Third person reminder: I deal with → He/She deals with · I focus on → He/She focuses on · I specialize in → He/She specializes in</div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 5 -->
+  <div class="section">
+    <div class="section-title">Part 5: The Role Play Cards</div>
+    <div class="section-time">⏱ 4–5 minutes</div>
+    <div class="section-intro">Read each card and write 2–3 sentences describing this professional's role. Use at least 3 different chunks. Use the third person.</div>
+
+    <div class="profiles-grid">
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="profile-name">Lucas Almeida</div>
+          <div class="profile-role">Feed Logistics Coordinator · NutriRações</div>
+        </div>
+        <div class="profile-body">Daily tasks: Scheduling deliveries, coordinating routes, checking warehouse stock.</div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="profile-name">Ana Bezerra</div>
+          <div class="profile-role">Export Sales Representative · AgriGlobal</div>
+        </div>
+        <div class="profile-body">Daily tasks: Negotiating contracts, communicating with international clients, preparing export documentation.</div>
+      </div>
+    </div>
+
+    <div class="qblock">
+      <div class="qlabel">Describe Lucas — use HE</div>
+      <div class="qhint">Use at least 3 different chunks.</div>
+      <textarea id="d3_lucas" placeholder="He works at... He's responsible for... He deals with..." rows="4"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d3_lucas')">💡 See Example</button>
+        <div class="example-panel" id="ex_d3_lucas"><div class="example-label">Example answer</div><div class="example-text">He works at NutriRações as a feed logistics coordinator. He's responsible for scheduling deliveries and coordinating routes across farms. He deals with warehouse stock and truck drivers every day.</div></div>
+      </div>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Describe Ana — use SHE</div>
+      <div class="qhint">Use at least 3 different chunks.</div>
+      <textarea id="d3_ana" placeholder="She works in... She's in charge of... She deals with..." rows="4"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d3_ana')">💡 See Example</button>
+        <div class="example-panel" id="ex_d3_ana"><div class="example-label">Example answer</div><div class="example-text">She works in export sales at AgriGlobal as an export sales representative. She's in charge of negotiating contracts and communicating with international clients. She deals with export documentation on a daily basis.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ DAY 4 ══ -->
+<div class="day-panel" id="day-4">
+  <div class="day-header">
+    <div class="day-number">Unit 1 · Book 2 · Describing Your Job</div>
+    <div class="day-title">Listening — Professional Profiles</div>
+    <div class="day-subtitle">Hear the language in action — then make it yours</div>
+    <div class="day-time">⏱ 25–30 minutes</div>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" style="width:80%"></div></div>
+
+  <div class="tip-box">Today you listen to three agribusiness professionals introduce themselves. Each one uses the vocabulary and chunks you practiced on Days 2 and 3. Listen carefully — not just for WHAT they say, but for HOW they say it.</div>
+  <div class="tip-box amber">Listen to each clip once before reading the script. After listening, read the script and complete the exercises.</div>
+
+  <!-- CAMILA -->
+  <div class="section">
+    <div class="section-title">Clip A — Camila Rocha</div>
+    <div class="audio-box">
+      <div class="audio-header">
+        <div>
+          <div class="audio-speaker">🔊 Camila Rocha</div>
+          <div class="audio-role">Veterinary Field Specialist · BioFarm Solutions</div>
+        </div>
+        <div class="audio-btn-row">
+          <a href="https://drive.google.com/file/d/1kp_qiUPQ9DTIZPk5P-L_Usro-JXe2cuQ/view?usp=drive_link" target="_blank" class="audio-play-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            🎧 Abrir Áudio A
+          </a>
+          <button class="script-toggle" onclick="toggleScript('script-camila', this)">Ver script</button>
+        </div>
+      </div>
+      <div class="audio-script" id="script-camila">
+        <div class="script-sentence"><span>Hi, my name is Camila Rocha.</span></div>
+        <div class="script-sentence"><span>I work in animal health at BioFarm Solutions.</span></div>
+        <div class="script-sentence"><span>I work as a veterinary field specialist, and I'm responsible for monitoring herd health across multiple farms in the region.</span></div>
+        <div class="script-sentence"><span>I deal with vaccination programs and biosecurity protocols on a daily basis.</span></div>
+        <div class="script-sentence"><span>I work with cattle ranchers and poultry producers, and I offer advice on disease prevention and nutrition.</span></div>
+        <div class="script-sentence"><span>My main goal is to support farm productivity through better animal health management.</span></div>
+      </div>
+      <div class="audio-body">
+        <div class="qblock">
+          <div class="qlabel">1. Which area does she work IN, and where does she work AT?</div>
+          <textarea id="d4_camila_q1" placeholder="She works in... She works at..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">2. Write two responsibility chunks she uses:</div>
+          <textarea id="d4_camila_q2" placeholder="Chunk 1:... Chunk 2:..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">3. Who does she work WITH?</div>
+          <textarea id="d4_camila_q3" placeholder="She works with..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">4. Rewrite her introduction in 2–3 sentences using SHE</div>
+          <div class="qhint">Include: role, company, work + preposition, two chunks, one outcome.</div>
+          <textarea id="d4_camila_rewrite" placeholder="She works in... She works as... She's responsible for... She deals with..." rows="4"></textarea>
+          <div class="see-example-wrap">
+            <button class="see-example-btn" onclick="toggleExample('ex_d4_camila')">💡 See Example</button>
+            <div class="example-panel" id="ex_d4_camila"><div class="example-label">Example rewrite</div><div class="example-text">She works in animal health at BioFarm Solutions as a veterinary field specialist. She's responsible for monitoring herd health and deals with vaccination programs and biosecurity protocols daily. She works with cattle ranchers and poultry producers to support farm productivity.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THIAGO -->
+  <div class="section">
+    <div class="section-title">Clip B — Thiago Mendes</div>
+    <div class="audio-box">
+      <div class="audio-header">
+        <div>
+          <div class="audio-speaker">🔊 Thiago Mendes</div>
+          <div class="audio-role">Cold-Chain Coordinator · AgriRoute Export</div>
+        </div>
+        <div class="audio-btn-row">
+          <a href="https://drive.google.com/file/d/1pg5NE4bWEVO0GmtfCFGy2pwu6bvA8p7A/view?usp=drive_link" target="_blank" class="audio-play-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            🎧 Abrir Áudio B
+          </a>
+          <button class="script-toggle" onclick="toggleScript('script-thiago', this)">Ver script</button>
+        </div>
+      </div>
+      <div class="audio-script" id="script-thiago">
+        <div class="script-sentence"><span>My name is Thiago Mendes.</span></div>
+        <div class="script-sentence"><span>I work at AgriRoute Export, in the logistics department.</span></div>
+        <div class="script-sentence"><span>I work as a cold-chain coordinator, and I'm in charge of scheduling refrigerated transport for fresh agricultural products.</span></div>
+        <div class="script-sentence"><span>I deal with contracts, delivery timelines, and incident reports every day.</span></div>
+        <div class="script-sentence"><span>I work with truck drivers, warehouse teams, and international freight agents.</span></div>
+        <div class="script-sentence"><span>I focus on temperature control and last-mile delivery to make sure products arrive on time and within quality standards.</span></div>
+      </div>
+      <div class="audio-body">
+        <div class="qblock">
+          <div class="qlabel">1. Which department does he work IN, and what is his job title?</div>
+          <textarea id="d4_thiago_q1" placeholder="He works in... He works as..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">2. What is he IN CHARGE OF?</div>
+          <textarea id="d4_thiago_q2" placeholder="He's in charge of..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">3. What does he FOCUS ON to ensure quality?</div>
+          <textarea id="d4_thiago_q3" placeholder="He focuses on..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">4. Rewrite his introduction in 2–3 sentences using HE</div>
+          <textarea id="d4_thiago_rewrite" placeholder="He works at... He works as... He's in charge of... He focuses on..." rows="4"></textarea>
+          <div class="see-example-wrap">
+            <button class="see-example-btn" onclick="toggleExample('ex_d4_thiago')">💡 See Example</button>
+            <div class="example-panel" id="ex_d4_thiago"><div class="example-label">Example rewrite</div><div class="example-text">He works at AgriRoute Export in the logistics department as a cold-chain coordinator. He's in charge of scheduling refrigerated transport and focuses on temperature control and last-mile delivery. He works with truck drivers, warehouse teams, and international freight agents.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- YASMIN -->
+  <div class="section">
+    <div class="section-title">Clip C — Yasmin Ferreira</div>
+    <div class="audio-box">
+      <div class="audio-header">
+        <div>
+          <div class="audio-speaker">🔊 Yasmin Ferreira</div>
+          <div class="audio-role">Seed Quality &amp; Compliance Officer · AgriSeed Labs</div>
+        </div>
+        <div class="audio-btn-row">
+          <a href="https://drive.google.com/file/d/1TtRBiA9S79Rzg44pjO9I1ZqY_1bh5igT/view?usp=drive_link" target="_blank" class="audio-play-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            🎧 Abrir Áudio C
+          </a>
+          <button class="script-toggle" onclick="toggleScript('script-yasmin', this)">Ver script</button>
+        </div>
+      </div>
+      <div class="audio-script" id="script-yasmin">
+        <div class="script-sentence"><span>Hello, I'm Yasmin Ferreira.</span></div>
+        <div class="script-sentence"><span>I work as a seed quality and compliance officer at AgriSeed Labs.</span></div>
+        <div class="script-sentence"><span>I'm responsible for managing certification audits and lot traceability for all seed batches we produce.</span></div>
+        <div class="script-sentence"><span>I deal with germination tests and regulatory documentation on a daily basis.</span></div>
+        <div class="script-sentence"><span>I work in quality control and I work with our internal lab team and external auditors.</span></div>
+        <div class="script-sentence"><span>I specialize in compliance processes that protect our certifications and KPIs.</span></div>
+      </div>
+      <div class="audio-body">
+        <div class="qblock">
+          <div class="qlabel">1. What is her job title, and where does she work?</div>
+          <textarea id="d4_yasmin_q1" placeholder="She works as... She works at..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">2. What is she RESPONSIBLE FOR?</div>
+          <textarea id="d4_yasmin_q2" placeholder="She's responsible for..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">3. What does she SPECIALIZE IN?</div>
+          <textarea id="d4_yasmin_q3" placeholder="She specializes in..." rows="2"></textarea>
+        </div>
+        <div class="qblock">
+          <div class="qlabel">4. Rewrite her introduction in 2–3 sentences using SHE</div>
+          <textarea id="d4_yasmin_rewrite" placeholder="She works as... She works at... She's responsible for... She specializes in..." rows="4"></textarea>
+          <div class="see-example-wrap">
+            <button class="see-example-btn" onclick="toggleExample('ex_d4_yasmin')">💡 See Example</button>
+            <div class="example-panel" id="ex_d4_yasmin"><div class="example-label">Example rewrite</div><div class="example-text">She works as a seed quality and compliance officer at AgriSeed Labs. She's responsible for managing certification audits and lot traceability. She specializes in compliance processes and deals with germination tests and regulatory documentation daily.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="section">
+    <div class="section-title">Reflection</div>
+    <div class="qblock">
+      <div class="qlabel">What pattern did you notice across all 3 clips?</div>
+      <div class="qhint">Think about the verbs. When Camila says "I work", Thiago says "I work". But when YOU describe them, what changes?</div>
+      <textarea id="d4_reflection" placeholder="Write what you noticed..." rows="3"></textarea>
+    </div>
+    <div class="tip-box">I work → He works / She works / She specializes / He focuses / She deals — that S is the Present Simple third person singular. You've been using it all week without realizing it.</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ DAY 5 ══ -->
+<div class="day-panel" id="day-5">
+  <div class="day-header">
+    <div class="day-number">Unit 1 · Book 2 · Describing Your Job</div>
+    <div class="day-title">Your 60-Second Pitch</div>
+    <div class="day-subtitle">Everything you learned this week — now it's yours</div>
+    <div class="day-time">⏱ 25–30 minutes</div>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+
+  <!-- VIDEO -->
+  <div class="video-btn-wrap">
+    <button class="video-btn" onclick="openYtModal('https://youtu.be/hJePYb6qL7s')">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      Assistir Vídeo — Dia 5
+    </button>
+  </div>
+
+  <div class="tip-box amber">Before you start: open Day 1 and read your 30-second attempt. Keep it in mind as you work through today — the difference will be clear.</div>
+
+  <!-- VOCABULARY DAY 5 -->
+  <div class="section">
+    <div class="section-title">Key Vocabulary — Day 5</div>
+    <div class="section-intro">Advanced expressions for your pitch. Review the vocabulary below.</div>
+    <div class="vocab-grid" id="vocab-d5"></div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 1 -->
+  <div class="section">
+    <div class="section-title">Part 1: Your Professional Profile</div>
+    <div class="section-time">⏱ 10–12 minutes</div>
+    <div class="section-intro">Write a complete professional profile about yourself. Use the structure below. Aim for 6–8 sentences you could actually use in a real context.</div>
+
+    <div class="pitch-section">
+      <div class="pitch-section-label">Block 1</div>
+      <div class="pitch-section-title">Who you are and where you work</div>
+      <div class="pitch-section-hint">Use: I work as a/an... · I work at... · I work in...</div>
+      <textarea id="d5_block1" placeholder="Write your opening sentences..." rows="3"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d5_block1')">💡 See Example</button>
+        <div class="example-panel" id="ex_d5_block1"><div class="example-label">Example</div><div class="example-text">I work as a grain export coordinator at AgroBrasil, a cooperative based in Goiás. I work in the international trade department and have been in this role for four years.</div></div>
+      </div>
+    </div>
+    <div class="pitch-section">
+      <div class="pitch-section-label">Block 2</div>
+      <div class="pitch-section-title">Your main responsibilities</div>
+      <div class="pitch-section-hint">Use at least 3 different chunks: I'm responsible for... · I deal with... · I'm in charge of... · I specialize in... · I focus on...</div>
+      <textarea id="d5_block2" placeholder="Write your responsibilities..." rows="5"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d5_block2')">💡 See Example</button>
+        <div class="example-panel" id="ex_d5_block2"><div class="example-label">Example</div><div class="example-text">I'm responsible for managing relationships with international buyers in Asia and Europe. I deal with export documentation, contracts, and shipping logistics on a daily basis. I'm in charge of our quarterly export planning and focus on quality control throughout the supply chain.</div></div>
+      </div>
+    </div>
+    <div class="pitch-section">
+      <div class="pitch-section-label">Block 3</div>
+      <div class="pitch-section-title">Who you work with</div>
+      <div class="pitch-section-hint">Use: I work with...</div>
+      <textarea id="d5_block3" placeholder="I work with..." rows="2"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d5_block3')">💡 See Example</button>
+        <div class="example-panel" id="ex_d5_block3"><div class="example-label">Example</div><div class="example-text">I work with farmers, freight agents, port operators, and our internal sales team.</div></div>
+      </div>
+    </div>
+    <div class="pitch-section">
+      <div class="pitch-section-label">Block 4</div>
+      <div class="pitch-section-title">What makes your work unique or challenging</div>
+      <textarea id="d5_block4" placeholder="Write what makes your job unique..." rows="3"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d5_block4')">💡 See Example</button>
+        <div class="example-panel" id="ex_d5_block4"><div class="example-label">Example</div><div class="example-text">The most challenging part of my job is negotiating complex contracts in English under time pressure — which is exactly why I'm here.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 2 -->
+  <div class="section">
+    <div class="section-title">Part 2: The 60-Second Pitch</div>
+    <div class="section-time">⏱ 8–10 minutes</div>
+    <div class="section-intro">Condense your profile into a 60-second spoken introduction. This is NOT a script to memorize — it's a guide to speak naturally.</div>
+
+    <div class="tip-box navy">Rules for the pitch: use at least 3 chunks · use at least 2 work + preposition patterns · end with something that makes the other person want to ask a question.</div>
+
+    <div class="qblock">
+      <div class="qlabel">My key points — in order</div>
+      <div class="qhint">Write the points you want to hit, not a script. Keywords and phrases, not full sentences.</div>
+      <textarea id="d5_pitch_points" placeholder="1. ...&#10;2. ...&#10;3. ...&#10;4. ...&#10;5. ..." rows="6"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d5_pitch_points')">💡 See Example</button>
+        <div class="example-panel" id="ex_d5_pitch_points"><div class="example-label">Example key points</div><div class="example-text">1. Job title + company + location<br>2. Work in grain exports / responsible for international buyers<br>3. Deal with documentation + shipping logistics<br>4. Work with farmers and freight agents<br>5. End: negotiating in English under pressure</div></div>
+      </div>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">The sentence I want to end with</div>
+      <div class="qhint">Something that invites a follow-up question or shows what makes you stand out.</div>
+      <textarea id="d5_pitch_ending" placeholder="Write your closing sentence..." rows="2"></textarea>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 3 -->
+  <div class="section">
+    <div class="section-title">Part 3: Describe Your Professor</div>
+    <div class="section-time">⏱ 4–5 minutes</div>
+    <div class="section-intro">In class, your professor will introduce themselves briefly. After they do, you will describe them in the third person — using everything you learned this week. Practice now with what you already know about them.</div>
+
+    <div class="qblock">
+      <div class="qlabel">What you know about your professor — third person</div>
+      <div class="qhint">Use he/she works as... · he/she works at... · he/she is responsible for... · he/she specializes in... Don't forget the S!</div>
+      <textarea id="d5_professor" placeholder="He/She works as... He/She specializes in... He/She deals with..." rows="4"></textarea>
+      <div class="see-example-wrap">
+        <button class="see-example-btn" onclick="toggleExample('ex_d5_professor')">💡 See Example</button>
+        <div class="example-panel" id="ex_d5_professor"><div class="example-label">Example</div><div class="example-text">She works as an English teacher and specializes in business English for agribusiness professionals. She deals with speaking, listening, and vocabulary on a daily basis. She works with students from different areas of agriculture and focuses on practical communication skills.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- PART 4 — THE COMPARISON -->
+  <div class="section">
+    <div class="section-title">Part 4: The Comparison</div>
+    <div class="section-time">⏱ 3–4 minutes</div>
+
+    <div class="comparison-box">
+      <div class="comparison-side left">
+        <div class="comparison-label">Day 1 — What you wrote</div>
+        <div class="section-intro" style="margin:0; font-size:13px;">Go back to Day 1 and re-read your 30-second attempt.</div>
+      </div>
+      <div class="comparison-side right">
+        <div class="comparison-label">Day 5 — What you can do now</div>
+        <div class="section-intro" style="margin:0; font-size:13px;">Look at your profile and pitch from today.</div>
+      </div>
+    </div>
+
+    <div class="qblock">
+      <div class="qlabel">What is the biggest difference between Day 1 and today?</div>
+      <textarea id="d5_comparison" placeholder="Write what changed..." rows="3"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">Which chunk or expression do you feel most confident using now?</div>
+      <textarea id="d5_confident" placeholder="Write your answer..." rows="2"></textarea>
+    </div>
+    <div class="qblock">
+      <div class="qlabel">What is one thing you still want to improve?</div>
+      <textarea id="d5_improve" placeholder="Write your answer..." rows="2"></textarea>
+    </div>
+  </div>
+
+  <div class="ready-box">
+    <p><strong>Bring all 5 days of preparation to class.</strong></p>
+    <p>Your professor will ask you to deliver your 60-second pitch — then do it again, better. They will also ask you to describe a colleague. The goal is not perfection.</p>
+    <p><strong>The goal is YOUR voice, in English, about YOUR work.</strong></p>
+  </div>
+</div>
+
+</div><!-- /content -->
+
+<!-- TOOLBAR -->
+<div class="toolbar">
+  <button class="toolbar-btn save" onclick="saveAll()">💾 Save</button>
+  <button class="toolbar-btn download" onclick="downloadAnswers()">⬇️ Download</button>
+  <button class="toolbar-btn clear" onclick="clearAll()">🗑 Clear all</button>
+</div>
+<div class="save-indicator" id="saveIndicator">✓ Saved</div>
+
+<script>
+const STORAGE_KEY = 'talkit_unit1_book2_v2';
+
+// ── YOUTUBE MODAL ─────────────────────────────────────────────────────────
+function openYtModal(url) {
+  if (!url || url.startsWith('[')) {
+    alert('Video not available yet. Link will be added soon!');
+    return;
+  }
+  window.open(url, '_blank');
+}
+
+
+// ── VOCABULARY DATA ───────────────────────────────────────────────────────
+const VOCAB = {
+  1: [
+    { word: 'job title', pt: 'cargo / título profissional', ex: 'My job title is Export Manager.' },
+    { word: 'responsibility', pt: 'responsabilidade', ex: 'My main responsibility is quality control.' },
+    { word: 'trade fair', pt: 'feira comercial / expo', ex: 'We met at an international trade fair.' },
+    { word: 'introduce yourself', pt: 'apresentar-se', ex: 'Can you introduce yourself in English?' },
+    { word: 'professional profile', pt: 'perfil profissional', ex: 'Write a short professional profile.' },
+    { word: 'on a daily basis', pt: 'diariamente / no dia a dia', ex: 'I deal with farmers on a daily basis.' },
+    { word: 'crop production', pt: 'produção agrícola', ex: 'He focuses on crop production and yield.' },
+    { word: 'farming practices', pt: 'práticas agrícolas', ex: 'She specializes in sustainable farming practices.' },
+    { word: 'potential buyer', pt: 'comprador em potencial', ex: 'A potential buyer approached us at the event.' },
+    { word: 'dairy farmer', pt: 'produtor de leite', ex: 'I work with cattle ranchers and dairy farmers.' },
+  ],
+  2: [
+    { word: 'grain marketing', pt: 'comercialização de grãos', ex: 'I work in grain marketing at a cooperative.' },
+    { word: 'livestock specialist', pt: 'especialista em pecuária', ex: 'She works as a livestock specialist.' },
+    { word: 'grain merchandiser', pt: 'negociador de grãos', ex: 'He works as a grain merchandiser at Harvester.' },
+    { word: 'logistics department', pt: 'departamento de logística', ex: 'He works in the logistics department.' },
+    { word: 'animal nutrition', pt: 'nutrição animal', ex: 'She is responsible for animal nutrition.' },
+    { word: 'export documentation', pt: 'documentação de exportação', ex: 'I work with export documentation every day.' },
+    { word: 'sector', pt: 'setor', ex: 'I work in the agribusiness sector.' },
+    { word: 'warehouse team', pt: 'equipe de armazém', ex: 'I work with warehouse teams and drivers.' },
+    { word: 'sales contract', pt: 'contrato de venda', ex: 'She negotiates sales contracts with buyers.' },
+    { word: 'cooperative', pt: 'cooperativa', ex: 'I work at a grain cooperative in Minas Gerais.' },
+  ],
+  3: [
+    { word: 'biosecurity protocol', pt: 'protocolo de biosseguridade', ex: 'I deal with biosecurity protocols daily.' },
+    { word: 'vaccination program', pt: 'programa de vacinação', ex: 'She manages vaccination programs on farms.' },
+    { word: 'herd health', pt: 'saúde do rebanho', ex: 'I\'m responsible for monitoring herd health.' },
+    { word: 'poultry performance', pt: 'desempenho avícola', ex: 'He focuses on poultry performance and feed.' },
+    { word: 'cattle reproduction', pt: 'reprodução bovina', ex: 'She specializes in cattle reproduction.' },
+    { word: 'field support', pt: 'suporte de campo', ex: 'I offer field support to producers across the region.' },
+    { word: 'in charge of', pt: 'responsável por / encarregado de', ex: 'She is in charge of the export team.' },
+    { word: 'specialize in', pt: 'especializar-se em', ex: 'He specializes in soil health and agronomy.' },
+    { word: 'offer advice on', pt: 'oferecer consultoria sobre', ex: 'I offer advice on nutrition and disease prevention.' },
+    { word: 'technical meeting', pt: 'reunião técnica', ex: 'I deal with technical meetings every week.' },
+  ],
+  5: [
+    { word: 'compliance', pt: 'conformidade / compliance', ex: 'She specializes in compliance processes.' },
+    { word: 'traceability', pt: 'rastreabilidade', ex: 'Lot traceability is essential for certification.' },
+    { word: 'cold chain', pt: 'cadeia do frio', ex: 'He manages cold-chain logistics for fresh produce.' },
+    { word: 'freight agent', pt: 'agente de frete / transitário', ex: 'I work with international freight agents.' },
+    { word: 'certification audit', pt: 'auditoria de certificação', ex: 'She is responsible for certification audits.' },
+    { word: 'regulatory documentation', pt: 'documentação regulatória', ex: 'I deal with regulatory documentation daily.' },
+    { word: 'germination test', pt: 'teste de germinação', ex: 'She deals with germination tests at the lab.' },
+    { word: 'last-mile delivery', pt: 'entrega de última milha', ex: 'He focuses on last-mile delivery performance.' },
+    { word: 'supply chain', pt: 'cadeia de suprimentos', ex: 'I focus on quality throughout the supply chain.' },
+    { word: 'stand out', pt: 'se destacar', ex: 'Your pitch should end with what makes you stand out.' },
+  ]
+};
+
+function buildVocabGrid(day) {
+  const container = document.getElementById(`vocab-d${day}`);
+  if (!container || !VOCAB[day]) return;
+  VOCAB[day].forEach((item) => {
+    container.innerHTML += `
+      <div class="vocab-card">
+        <div class="vocab-word">${item.word}</div>
+        <div class="vocab-translation">${item.pt}</div>
+        <div class="vocab-example">${item.ex}</div>
+      </div>`;
+  });
+}
+
+// ── PREPOSITION EXERCISES ─────────────────────────────────────────────────
+const prepExercises = [
+  { sent: 'I work ___ a swine nutrition consultant at SuinTech.', correct: 'AS', why: 'job title/role' },
+  { sent: 'She works ___ biosecurity protocols and vaccination programs.', correct: 'WITH', why: 'processes/tools' },
+  { sent: 'He works ___ NutriRações, in the logistics department.', correct: 'AT', why: 'specific company' },
+  { sent: 'They work ___ grain sales and support the export team.', correct: 'IN', why: 'area/sector' },
+  { sent: 'I work ___ cattle ranchers and dairy farmers every day.', correct: 'WITH', why: 'people' },
+  { sent: 'She works ___ animal health at a large cooperative.', correct: 'IN', why: 'field/sector' },
+];
+
+function renderDay2() {
+  const cont = document.getElementById('preposition-exercises');
+  if (!cont) return;
+  prepExercises.forEach((ex, i) => {
+    cont.innerHTML += `
+      <div class="qblock" id="prep-qblock-${i}">
+        <div class="qlabel">Sentence ${i + 1}</div>
+        <div class="qtext" style="font-style:italic; color:var(--navy);">"${ex.sent}"</div>
+        <div class="qhint">Choose: IN / AT / WITH / AS — and write in one word why you chose it.</div>
+        <div class="corrector-wrap">
+          <input type="text" id="d2_prep_${i}" placeholder="Preposition..." style="text-transform:uppercase;" oninput="this.value=this.value.toUpperCase()">
+          <input type="text" id="d2_why_${i}" placeholder="Why? (one word)">
+          <button class="check-btn" onclick="checkPrep(${i})">✓ Check</button>
+        </div>
+        <div id="d2_fb_${i}"></div>
+      </div>`;
+  });
+}
+
+function checkPrep(i) {
+  const val = (document.getElementById(`d2_prep_${i}`).value || '').trim().toUpperCase();
+  const correct = prepExercises[i].correct;
+  const why = prepExercises[i].why;
+  const fb = document.getElementById(`d2_fb_${i}`);
+  if (!val) { fb.innerHTML = ''; return; }
+
+  if (val === correct) {
+    fb.innerHTML = `<div class="feedback-correct">✅ Correct! <span class="feedback-hint">WORK ${correct} = ${why}</span></div>`;
+  } else if (['IN','AT','WITH','AS'].includes(val)) {
+    fb.innerHTML = `<div class="feedback-wrong">❌ Not quite. <span class="feedback-hint">Hint: think about what changes in meaning — area, company, people/tools, or role?</span></div>`;
+  } else {
+    fb.innerHTML = `<div class="feedback-wrong">❌ Type one of: IN / AT / WITH / AS</div>`;
+  }
+  updatePrepScore();
+  saveAll();
+}
+
+function checkAllPreps() {
+  prepExercises.forEach((_, i) => checkPrep(i));
+}
+
+function updatePrepScore() {
+  let correct = 0;
+  prepExercises.forEach((ex, i) => {
+    const val = (document.getElementById(`d2_prep_${i}`)?.value || '').trim().toUpperCase();
+    if (val === ex.correct) correct++;
+  });
+  const bar = document.getElementById('score-bar');
+  const display = document.getElementById('score-display');
+  if (bar && display) {
+    bar.style.display = 'flex';
+    const emoji = correct === prepExercises.length ? '🎯' : correct >= prepExercises.length / 2 ? '💪' : '📚';
+    display.textContent = `${emoji} ${correct} / ${prepExercises.length}`;
+    display.style.color = correct === prepExercises.length ? 'var(--green)' : correct >= prepExercises.length / 2 ? 'var(--amber)' : 'var(--red)';
+  }
+}
+
+// ── CHUNK PRACTICE ────────────────────────────────────────────────────────
+const chunkItems = [
+  "I'm responsible for",
+  "I deal with",
+  "I'm in charge of",
+  "I specialize in",
+  "I focus on",
+  "I offer advice on",
+  "I work in",
+  "I work with",
+];
+
+function renderDay3() {
+  // Chunk bank
+  const bankList = document.getElementById('chunk-bank-list');
+  if (bankList) {
+    chunkItems.forEach(chunk => {
+      bankList.innerHTML += `<div class="chunk-item"><span class="chunk-check">✅</span><span>${chunk}...</span></div>`;
+    });
+  }
+
+  // Chunk practice exercises
+  const cont = document.getElementById('chunk-practice-d3');
+  if (!cont) return;
+  chunkItems.forEach((chunk, i) => {
+    cont.innerHTML += `
+      <div class="qblock">
+        <div class="qlabel">${chunk}...</div>
+        <textarea id="d3_chunk_${i}" placeholder="Complete with a word or phrase from the Word Bank..." rows="2"></textarea>
+        <button class="check-btn" onclick="checkChunk(${i})" style="margin-top:8px;width:100%;">✓ Check</button>
+        <div id="d3_chunk_fb_${i}"></div>
+      </div>`;
+  });
+}
+
+function checkChunk(i) {
+  const val = (document.getElementById(`d3_chunk_${i}`)?.value || '').trim();
+  const fb = document.getElementById(`d3_chunk_fb_${i}`);
+  if (!val) { fb.innerHTML = ''; return; }
+  const wordBankTerms = ['nutrition','field support','vaccination programs','grain sales','biosecurity','farm visits','technical meetings','client communication','logistics','poultry performance','animal health','cattle reproduction','contracts and pricing','export documentation','quality control'];
+  const usedWB = wordBankTerms.some(term => val.toLowerCase().includes(term.toLowerCase()));
+  if (usedWB) {
+    fb.innerHTML = `<div class="feedback-correct">✅ Good! Your sentence uses professional agribusiness vocabulary.</div>`;
+  } else {
+    fb.innerHTML = `<div class="feedback-open">💡 Try using one of the Word Bank terms for a more professional result.</div>`;
+  }
+  saveAll();
+}
+
+function checkAllChunks() {
+  chunkItems.forEach((_, i) => checkChunk(i));
+  document.getElementById('chunk-score-display').style.display = 'flex';
+  let count = chunkItems.filter((_, i) => {
+    const val = document.getElementById(`d3_chunk_${i}`)?.value?.trim();
+    return val && val.length > 3;
+  }).length;
+  document.getElementById('chunk-score-num').textContent = `${count} / ${chunkItems.length} completed`;
+}
+
+// ── SCRIPT TOGGLE ─────────────────────────────────────────────────────────
+function toggleScript(id, btn) {
+  const el = document.getElementById(id);
+  if (el.classList.contains('visible')) {
+    el.classList.remove('visible');
+    btn.textContent = 'Ver script';
+  } else {
+    el.classList.add('visible');
+    btn.textContent = 'Ocultar script';
+  }
+}
+
+// ── EXAMPLE TOGGLE ────────────────────────────────────────────────────────
+function toggleExample(id) {
+  const el = document.getElementById(id);
+  const btn = document.querySelector(`[data-example="${id}"], [onclick="toggleExample('${id}')"]`);
+  if (!el) return;
+  const visible = el.classList.contains('visible');
+  el.classList.toggle('visible', !visible);
+  if (btn) btn.textContent = visible ? '💡 See Example' : '💡 Hide Example';
+}
+
+// ── NAVIGATION ────────────────────────────────────────────────────────────
+function switchDay(day) {
+  document.querySelectorAll('.day-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('day-' + day).classList.add('active');
+  document.querySelectorAll('.tab-btn')[day - 1].classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  setTimeout(loadAll, 50);
+}
+
+// ── STORAGE ───────────────────────────────────────────────────────────────
+function getAllInputIds() {
+  return Array.from(document.querySelectorAll('textarea, input[type="text"]'))
+    .map(el => el.id).filter(Boolean);
+}
+
+function saveAll() {
+  const data = {};
+  getAllInputIds().forEach(id => {
+    const el = document.getElementById(id);
+    if (el) data[id] = el.value;
+  });
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  const ind = document.getElementById('saveIndicator');
+  ind.classList.add('show');
+  setTimeout(() => ind.classList.remove('show'), 2000);
+}
+
+function loadAll() {
+  const raw = localStorage.getItem(STORAGE_KEY);
+  if (!raw) return;
+  const data = JSON.parse(raw);
+  Object.entries(data).forEach(([id, val]) => {
+    const el = document.getElementById(id);
+    if (el) el.value = val;
+  });
+  prepExercises.forEach((_, i) => {
+    const el = document.getElementById(`d2_prep_${i}`);
+    if (el && el.value.trim()) checkPrep(i);
+  });
+  chunkItems.forEach((_, i) => {
+    const el = document.getElementById(`d3_chunk_${i}`);
+    if (el && el.value.trim()) checkChunk(i);
+  });
+}
+
+function clearAll() {
+  if (!confirm('Are you sure you want to clear ALL your answers? This cannot be undone.')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  document.querySelectorAll('textarea, input[type="text"]').forEach(el => el.value = '');
+  document.querySelectorAll('[id^="d2_fb_"], [id^="d3_chunk_fb_"]').forEach(el => el.innerHTML = '');
+  const bar = document.getElementById('score-bar');
+  if (bar) bar.style.display = 'none';
+}
+
+// ── DOWNLOAD ──────────────────────────────────────────────────────────────
+function downloadAnswers() {
+  saveAll();
+  const raw = localStorage.getItem(STORAGE_KEY);
+  const data = raw ? JSON.parse(raw) : {};
+
+  const sections = [
+    { day: 1, title: 'Day 1 — Activate + Diagnostic', fields: [
+      ['30-second attempt', 'd1_pitch_attempt'],
+      ['What felt most difficult', 'd1_difficulty'],
+      ['Job title and location', 'd1_q1'],
+      ['Main responsibilities', 'd1_q2'],
+      ['Who you work with', 'd1_q3'],
+      ['Products or services', 'd1_q4'],
+      ['What makes your job unique', 'd1_q5'],
+      ['Describe Jake (HE)', 'd1_jake'],
+      ['Describe Carla (SHE)', 'd1_carla'],
+    ]},
+    { day: 2, title: 'Day 2 — Work IN / AT / WITH / AS', fields: [
+      ...prepExercises.map((_, i) => [`Sentence ${i+1} — preposition`, `d2_prep_${i}`]),
+      ...prepExercises.map((_, i) => [`Sentence ${i+1} — why`, `d2_why_${i}`]),
+      ['I work IN...', 'd2_in'],
+      ['I work AT...', 'd2_at'],
+      ['I work WITH...', 'd2_with'],
+      ['I work AS...', 'd2_as'],
+      ['My combined sentence', 'd2_combined'],
+      ['Describe Tom (HE)', 'd2_tom'],
+      ['Describe Nina (SHE)', 'd2_nina'],
+    ]},
+    { day: 3, title: 'Day 3 — Responsibility Chunks', fields: [
+      ['Difference: responsible for vs. in charge of', 'd3_diff1'],
+      ['Difference: deal with vs. focus on', 'd3_diff2'],
+      ['Difference: specialize in vs. offer advice on', 'd3_diff3'],
+      ...chunkItems.map((c, i) => [c, `d3_chunk_${i}`]),
+      ['My 4 chunks (first person)', 'd3_my_chunks'],
+      ['A colleague (third person)', 'd3_colleague'],
+      ['Describe Lucas (HE)', 'd3_lucas'],
+      ['Describe Ana (SHE)', 'd3_ana'],
+    ]},
+    { day: 4, title: 'Day 4 — Listening', fields: [
+      ['Camila Q1 — work in/at', 'd4_camila_q1'],
+      ['Camila Q2 — responsibility chunks', 'd4_camila_q2'],
+      ['Camila Q3 — work with', 'd4_camila_q3'],
+      ['Camila — rewrite in SHE', 'd4_camila_rewrite'],
+      ['Thiago Q1 — work in/as', 'd4_thiago_q1'],
+      ['Thiago Q2 — in charge of', 'd4_thiago_q2'],
+      ['Thiago Q3 — focus on', 'd4_thiago_q3'],
+      ['Thiago — rewrite in HE', 'd4_thiago_rewrite'],
+      ['Yasmin Q1 — job title/location', 'd4_yasmin_q1'],
+      ['Yasmin Q2 — responsible for', 'd4_yasmin_q2'],
+      ['Yasmin Q3 — specialize in', 'd4_yasmin_q3'],
+      ['Yasmin — rewrite in SHE', 'd4_yasmin_rewrite'],
+      ['Reflection', 'd4_reflection'],
+    ]},
+    { day: 5, title: 'Day 5 — Your 60-Second Pitch', fields: [
+      ['Block 1 — Who you are and where you work', 'd5_block1'],
+      ['Block 2 — Main responsibilities', 'd5_block2'],
+      ['Block 3 — Who you work with', 'd5_block3'],
+      ['Block 4 — What makes your work unique', 'd5_block4'],
+      ['Pitch — key points in order', 'd5_pitch_points'],
+      ['Pitch — closing sentence', 'd5_pitch_ending'],
+      ['Describe your professor', 'd5_professor'],
+      ['Biggest difference from Day 1', 'd5_comparison'],
+      ['Most confident chunk', 'd5_confident'],
+      ['One thing to improve', 'd5_improve'],
+    ]},
+  ];
+
+  let html = `<!DOCTYPE html><html><head><meta charset="UTF-8">
+  <title>Unit 1 — My Answers</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 24px; color: #1a1a1a; }
+    h1 { color: #1a5c1a; font-size: 22px; border-bottom: 2px solid #1a5c1a; padding-bottom: 8px; margin-bottom: 4px; }
+    h2 { color: #1a5c1a; font-size: 16px; margin-top: 32px; border-left: 4px solid #1a5c1a; padding-left: 10px; }
+    h3 { color: #666; font-size: 12px; margin-top: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+    .answer { background: #f5f5f5; border-left: 3px solid #1a5c1a; padding: 10px 14px; margin: 4px 0 12px; font-size: 14px; line-height: 1.65; white-space: pre-wrap; min-height: 22px; }
+    .empty { color: #aaa; font-style: italic; }
+    p.meta { color: #999; font-size: 12px; margin-top: 4px; }
+    .page-break { page-break-after: always; margin-bottom: 40px; }
+  </style></head><body>
+  <h1>Unit 1 — Describing Your Job</h1>
+  <p class="meta">TalkItEasy Agro English Program · Book 2 · Downloaded on ${new Date().toLocaleDateString('pt-BR')}</p>`;
+
+  sections.forEach((sec, idx) => {
+    html += `<div class="${idx < sections.length - 1 ? 'page-break' : ''}"><h2>${sec.title}</h2>`;
+    sec.fields.forEach(([label, id]) => {
+      const val = data[id] || '';
+      html += `<h3>${label}</h3><div class="answer">${val ? val.replace(/</g,'&lt;') : '<span class="empty">No answer written</span>'}</div>`;
+    });
+    html += '</div>';
+  });
+  html += '</body></html>';
+
+  const blob = new Blob([html], { type: 'text/html' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'Unit1_DescribingYourJob_MyAnswers.html';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+// ── AUTO-SAVE ──────────────────────────────────────────────────────────────
+document.addEventListener('input', () => {
+  clearTimeout(window._saveTimer);
+  window._saveTimer = setTimeout(saveAll, 1200);
+});
+
+// ── INIT ───────────────────────────────────────────────────────────────────
+[1, 2, 3, 5].forEach(buildVocabGrid);
+renderDay2();
+renderDay3();
+loadAll();
+</script>
+</body>
+</html>
